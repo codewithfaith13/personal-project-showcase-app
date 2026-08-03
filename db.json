@@ -1,0 +1,20 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Northwind Rebrand",
+      "description": "Full visual identity refresh for a regional grocery co-op, including logo, packaging, and signage."
+    },
+    {
+      "id": "2",
+      "title": "Aperture Festival Site",
+      "description": "Marketing site and ticketing flow for an independent film festival."
+    },
+    {
+      "title": "mobile app ",
+      "description": "social media\n",
+      "id": "0fAojMCshts"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

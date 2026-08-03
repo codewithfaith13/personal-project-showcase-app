@@ -1,23 +1,42 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from "react";
+import ProjectForm from "./components/ProjectForm";
+import SearchBar from "./components/SearchBar";
+import ProjectCard from "./components/ProjectCard";
+import useProjects from "./hooks/useProjects";
+import "./App.css";
 
 function App() {
+  const { projects, addProject, deleteProject } = useProjects();
+  const [search, setSearch] = useState("");
+
+  const filtered = projects.filter((p) =>
+    p.title.toLowerCase().includes(search.toLowerCase())
+  );
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div className="app">
+      <header className="header">
+        <h1>Project Showcase</h1>
+        <p>Displaying our latest creative work</p>
       </header>
+
+      <ProjectForm onAddProject={addProject} />
+
+      <SearchBar searchTerm={search} onSearchChange={setSearch} />
+
+      <div className="projects-grid">
+        {filtered.length > 0 ? (
+          filtered.map((project) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              onDelete={deleteProject}
+            />
+          ))
+        ) : (
+          <p className="no-projects">No projects found</p>
+        )}
+      </div>
     </div>
   );
 }
