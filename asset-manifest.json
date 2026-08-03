@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/personal-project-showcase-app/static/css/main.f286b82f.css",
+    "main.js": "/personal-project-showcase-app/static/js/main.abee3002.js",
+    "static/js/453.0ce4114a.chunk.js": "/personal-project-showcase-app/static/js/453.0ce4114a.chunk.js",
+    "index.html": "/personal-project-showcase-app/index.html",
+    "main.f286b82f.css.map": "/personal-project-showcase-app/static/css/main.f286b82f.css.map",
+    "main.abee3002.js.map": "/personal-project-showcase-app/static/js/main.abee3002.js.map",
+    "453.0ce4114a.chunk.js.map": "/personal-project-showcase-app/static/js/453.0ce4114a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f286b82f.css",
+    "static/js/main.abee3002.js"
+  ]
+}
